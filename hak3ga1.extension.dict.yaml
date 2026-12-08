@@ -93,7 +93,6 @@ sort: by_weight
 着	cok4	#zoek6: 唔～、～手
 着	zok3	#zoek3: 衣～
 啓	ki3
-餸	sung4
 
 # TTS
 妳	li1
@@ -102,23 +101,29 @@ sort: by_weight
 喎	vo3
 菇	gu1
 鯪	lang2
+餸	sung4
 
 啦	la3
 喺	he3	#類推讀音
 㗎	ga3	#類推讀音
+咗	zo3	#類推讀音
 瀅	yin2	#類推讀音
-
+刪	san1	#類推讀音
 
 # 多音字
 開	koi1	1000
 # 開始	koi1 ci3
 # 開始	hoi1 su3
-#開始	koi1 su3
+# 開始	koi1 su3
 
 # 《研究》同音字表勘誤
 # 乏	fap6	1000	#《客英字典》如此
 法	fap5	1000
 琺	fap5	1000
 砝	fap5	1000
+梵	fam4	1000
+帆	fam2	1000
+凡	fam2	1000
 經	gin1	#TTS 如此
 元	ngien2	#《客英字典》如此
+速	suk3
