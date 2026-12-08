@@ -7,6 +7,7 @@ sort: by_weight
 use_preset_vocabulary: true
 import_tables:
   - hak3ga1.extension
+  - hak3ga1.words
 ...
 
 # 《研究》同音字表
