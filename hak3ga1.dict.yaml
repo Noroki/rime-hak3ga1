@@ -8,6 +8,7 @@ use_preset_vocabulary: true
 import_tables:
   - hak3ga1.extension
   - hak3ga1.words
+  - hak3ga1.tts
 ...
 
 # 《研究》同音字表
