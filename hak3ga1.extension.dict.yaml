@@ -98,7 +98,6 @@ sort: by_weight
 妳	li1
 禰	li3
 喎	vo3
-喎	vo3
 菇	gu1
 鯪	lang2
 餸	sung4
@@ -114,7 +113,7 @@ sort: by_weight
 開	koi1	1000
 # 開始	koi1 ci3
 # 開始	hoi1 su3
-# 開始	koi1 su3
+開始	koi1 su3
 
 # 《研究》同音字表勘誤
 # 乏	fap6	1000	#《客英字典》如此
