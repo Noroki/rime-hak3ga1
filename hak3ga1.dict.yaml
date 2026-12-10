@@ -7,6 +7,7 @@ sort: by_weight
 use_preset_vocabulary: true
 import_tables:
   - hak3ga1.extension
+  - hak3ga1.var
   - hak3ga1.words
   - hak3ga1.tts
 ...
