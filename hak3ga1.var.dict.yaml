@@ -1,7 +1,7 @@
 # 字表來源：《香港客家話研究》第三章 香港客家話的多音字和特別發音
 ---
 name: hak3ga1.var
-version: "2026.12.10
+version: "2026.12.10"
 sort: by_weight
 use_preset_vocabulary: true
 ...
