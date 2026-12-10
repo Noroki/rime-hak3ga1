@@ -411,10 +411,10 @@ sort: by_weight
 𡰪	duk3
 叾	duk3
 督	duk4
-噎督	duk4
+噎督	et4 duk4	#打嗝
 礅	dun3
 噎	et4
-噎督	et4
+噎督	et4 duk4	#打嗝
 甌	eu1
 胚	foi1
 番	fon1
@@ -649,7 +649,7 @@ sort: by_weight
 鮮	sien1
 衰	soi1
 喪	song1
-喪豺	song1
+喪豺	song1 sai2
 馴	sun2
 忒	tet3
 掂	tiam4
@@ -779,8 +779,8 @@ sort: by_weight
 被	pi4
 被	pi1
 便	pien2
-片	pian3
-片	pian4
+片	pien3
+片	pien4
 漂	piau4
 鋪	pu1
 鋪	pu4
@@ -836,14 +836,14 @@ sort: by_weight
 覺	gau4
 莞	gon1
 乾	gon1
-乾	kian2
+乾	kien2
 核	het4
 卡	ka1
 翹	kiau2
 翹	hiau4
 樂	au4
 廿	ngiam4
-撚	ngian3
+撚	ngien3
 惡	vu4
 蛇	sa2
 蛇	yi4
@@ -852,7 +852,7 @@ sort: by_weight
 屬	suk4
 讀	tuk4
 讀	teu4
-咽	yan1
+咽	yen1
 嶼	yi2
 嶼	si4
 易	yi4
@@ -945,7 +945,7 @@ sort: by_weight
 伸	sin1
 士	su4
 飼	su4
-聽	ien
+# 聽	ien	#？
 舵	to2
 舵	tai4
 標	biau1
@@ -967,7 +967,7 @@ sort: by_weight
 計	gi4
 計	ge4
 經	gin1
-經	ien
+# 經	ien	#？
 輕	kin1
 輕	kiang1
 擎	kin2
@@ -976,7 +976,7 @@ sort: by_weight
 零	lang2
 輪	lun2
 輪	lin2
-眠	ien
+# 眠	ien	#？
 眠	min2
 命	min4
 命	miang4
@@ -1397,7 +1397,7 @@ sort: by_weight
 煮菜	zu3 coi4
 煲順	bau1 sun4
 熝順	luk4 sun4
-盪碗	long1
+盪碗	long1 von3
 捽	zut3
 掌屋	zong3 vuk3
 洗衫	se3 sam1
@@ -1531,7 +1531,7 @@ sort: by_weight
 薑嫲	giong1 ma2
 菜梗	coi4 gang3
 菜	coi4
-菜根	co4 igin1
+菜根	co4 gin1
 生果	sang1 go3
 打仔	da3 zai3
 桃仔	tau2 zai3
@@ -1864,7 +1864,7 @@ sort: by_weight
 牙刷	nga2 sot3
 牙膏	nga2 gau1
 盪口角	long1 heu3 gok3
-刷仔	sotzai3
+刷仔	sot3 zai3
 勺嫲	sok4 ma2
 水缸	sui3 gong1
 缽頭	bat3 teu2
@@ -1872,7 +1872,8 @@ sort: by_weight
 角仔	gok3 zai3
 罌哥	ang1 go1
 樽	zun1
-蓋	zut3 goi4
+卒	zut3	#（瓶）塞子 
+卒蓋	zut3 goi4	#（瓶）蓋子 
 甕	vung4
 缸	gong1
 酒酲	ziu4 cin2
@@ -1907,7 +1908,7 @@ sort: by_weight
 銻煲	tai1 bau1
 瓦煲	nga3 bau1
 鑊頭	vok4 teu2
-鑊仔	vokzai3
+鑊仔	vok4 zai3
 鑊蓋	vok4 goi4
 鑊鏟	vok4 can3
 鑊熮	vok4 lau1
@@ -1971,7 +1972,7 @@ sort: by_weight
 刨仔	pau2 zai3
 鉤仔	geu1 zai3
 鐵釘	dang1 zai3
-剪刀	zian3 dau1
+剪刀	zien3 dau1
 針	zim1
 串針	con4 zim1
 頂指	din3 zi3
@@ -2108,7 +2109,7 @@ sort: by_weight
 食唔嗨	sit4 m hoi1
 打胲約	da3 goi1 yok3
 轉膆	zon3 sio4
-打噎督	da3 et4 duk4
+打噎督	da3 et4 duk4	#打嗝
 雪糕	siet4 gau1
 雪條	siet4 tiau2
 饅頭	man2 teu2
@@ -2184,7 +2185,7 @@ sort: by_weight
 眼汁	ngan3 zip3
 眼屎	ngan3 si3
 目睡毛	muk3 soi4 mau1
-眼眉毛	ngan3
+眼眉毛	ngan3 mi2 mau1
 鼻公	pi4 gung1
 鼻公窿	pi4 gung1 lung1
 鼻膿	pi4 lung2
@@ -2258,7 +2259,7 @@ sort: by_weight
 脧仔	zoi1 zai3
 㞓屄	zi1 biet3
 大髀	tai4 bi3
-下相	giok3 lang2 du3
+下相	ha4 siong3
 膝頭	cit3 teu2
 腳瓤肚	giok3 lang2 du3
 腳眼仁	giok3 ngan3 yin2
@@ -2272,7 +2273,7 @@ sort: by_weight
 㿸牯	man4 gu3
 頦頷下	goi1 ngam1 ha1
 蛤蟆頦	ha2 ma2 goi1
-老哥	lau3 llau3 go1
+老哥	lau3 go1
 婦娘	bu1 ngiong2
 老人家	lau3 ngin2 ga1
 老伯頭	lau3 bak3 teu2
@@ -2308,9 +2309,9 @@ sort: by_weight
 聾佬	lung1 lau3
 啞佬	a3 lau3
 結佬	giet3 lau3
-缺啜仔	kiet3 zoi4
+缺啜仔	kiet3 zoi4 zai3	#zai3?, 豁嘴兒
 缺牙	kiet3 nga2
-側頭仔	zet3 teu2
+側頭仔	zet3 teu2 zai3	#zai3?, 歪脖子
 左犁跛	zo3 lai2 bai1
 鴨嫲蹄	ap3 ma2 tai2
 肥佬	pui2 lau3
@@ -2478,7 +2479,7 @@ sort: by_weight
 長生板	cong2 sang1 ban3
 入殮	ngip4 liam4
 上山	song1 san1
-上嶺	song1 liang1 gong1
+上嶺崗	song1 liang1 gong1	#出殯
 埋	mai2
 地	ti4
 墳頭	fun2 teu2
@@ -2489,7 +2490,7 @@ sort: by_weight
 金罌	gim1 ang1
 紙寶	zi3 bau1
 溪錢	kai1 cien2
-香爐缽	hiang1 lu2 bat3
+香爐缽	hiong1 lu2 bat3
 線香	sien4 hiong1
 香雞	hiong1 gai1
 祠堂	ci2 tong2
@@ -2536,7 +2537,7 @@ sort: by_weight
 刮痧	gat3 sa1
 熱氣	ngiet4 hi4
 作嘔	zok3 eu3
-屙屎唔出	o1 sim3 cut3
+屙屎唔出	o1 si3 m1 cut3	#便秘
 屙痢肚	o1 li4 du3
 肚胈屙	du3 pat4 o1
 唔消化	m siau3 fa4
@@ -2589,7 +2590,7 @@ sort: by_weight
 藥粉	yok4 gun3
 儆啜	kiang4 zoi4
 見功	gien4 gung1
-出痘仔	cut3 yeu4 zai3
+出痘仔	cut3 teu4 zai3
 失枕	sit3 zim3
 心氣痛	sim1 hi4 tung4
 唔知人事	m di1 ngin2 su4
@@ -2634,7 +2635,7 @@ sort: by_weight
 啄目睡	duk3 muk3 soi4
 瞇一下	mi2 yit3 ha4
 擘囉	mak3 lo4
-打哈嗤	daat4 ci4
+打哈嗤	da3 at4 ci4
 迒眠床	hong2 min2 cong2
 眠下去	min2 ha1 hi4
 睡目	soi4 muk3
@@ -2648,7 +2649,7 @@ sort: by_weight
 睴睡	kun1 soi4
 挺挺仰睡	ten1 ten1 ngong1 soi4
 那那側睡	la2 la2 zet3 soi4
-罯罯仆	am3 am3 phuk3
+罯罯仆	am3 am3 puk3
 睡晏晝覺	soi4 an4 ziu4 gau4
 目陰目陽	muk3 yin1 muk3 yang2
 捱夜	ngai2 ya4
@@ -2765,7 +2766,7 @@ sort: by_weight
 唱惹	cong4 ngia1
 威風	vui1 fung1
 擺架勢	bai3 ga4 se4
-擺面子	bai3 mien4 tsu3
+擺面子	bai3 mien4 zu3
 充好漢	cung1 hau3 hon4
 失禮	sit3 li1
 見笑	gien4 siau4
@@ -2884,7 +2885,7 @@ sort: by_weight
 平	piang2
 車站	ca1 cam4
 碼頭	ma1 teu2
-橋	kuiau2
+橋	kiau2
 街	gai1
 行人路	hang2 ngin2 lu4
 汽車	hi4 ca1
@@ -2969,7 +2970,7 @@ sort: by_weight
 下去	ha1 hi4
 攔	lan2
 抬	toi2
-跌嗨	diet3
+跌嗨	diet3 hoi1
 溜	liu1
 射	sa4
 磨	mo4
@@ -3055,8 +3056,8 @@ sort: by_weight
 磨嗦	mo1 so1
 滑頭	vat4 teu2
 下流	ha4 liu2
-唔愛面	moi4 mien4
-唔知羞	m di1 siu1
+唔愛面	m1 oi4 mien4
+唔知羞	m1 di1 siu1
 幾好下	git3 hau3 ha4
 冇用	mau2 yung4
 壞	fai4
@@ -3120,21 +3121,21 @@ sort: by_weight
 香	hiong1
 滑	vat4
 濕	sip3
-硬	mgang4
+硬	ngang4
 軟	ngion1
 一	yit3
 二	ngi4
 兩	liong3
-三	sam1 lin2 ca1
+三	sam1
 四	si4
-五	ngm
+五	ng3
 六	luk3
 七	cit3
 八	bat3
 九	giu3
 十	sip4
 百	bak3
-千	qien1
+千	cien1
 萬	man4
 億	yi4
 二十二	ngi4 sip4 ngi4
@@ -3181,7 +3182,7 @@ sort: by_weight
 劑	ze4
 塊錢	kai4 cien2
 隻花邊	zak3 fa1 bien1
-毫	hau2 zi3
+毫子	hau2 zu3	#zu3非zi3？
 你	ngi2
 吾兜	nga1 deu1
 厓哋	ngai2 di1
@@ -3431,7 +3432,7 @@ sort: by_weight
 惡雞嫲	ok3 gai1 ma2
 白蟻嚙	pak4 li1 ngat3
 霎瞇眼	sap3 mi1 ngan3
-殺鼠貓	sa3 tcu3 miau4
+殺鼠貓	sat3 cu3 miau4
 死對佢	si3 doi4 gi2
 死肭仔	si3 lep3 zai3
 死妹罌	si3 moi4 ang1
@@ -3682,7 +3683,7 @@ sort: by_weight
 呵呵凵凵	ko1 ko1 kem3 kem3
 爛爛漏漏	lan4 lan4 leu4 leu4
 撈撈夾夾	lau1 lau1 gap3 gap3
-碌碌練練	lukluk3 lien4 lien4
+碌碌練練	luk3 luk3 lien4 lien4
 拈拈捏捏	ngiam1 ngiam1 let3 let3
 爬爬蹶蹶	pa2 pa2 kiet4 kiet4
 偷偷攝攝	teu1 teu1 ngiap3 ngiap3
@@ -3694,7 +3695,7 @@ sort: by_weight
 皮爬極蹶	pi2 pa2 kit4 kiet4
 苦甘苦甘	fu3 gam1 fu3 gam2
 𥍉下𥍉下	ngiap3 ha4 ngiap3 ha4
-奢鼻奢鼻	sa1 pi4 sapi4
+奢鼻奢鼻	sa1 pi4 sa1 pi4
 酸甜酸甜	son1 tiam2 son1 tiam2
 酸果酸果	son1 go3 son1 go3
 畏羞畏羞	vui4 siu1 vui4 siu1
@@ -3917,12 +3918,12 @@ sort: by_weight
 沙公	sa2 gung1
 天阿公	tien1 a gung1
 唔愛	m1 moi4
-正先	zang4
-正來	zang4
+正先	zang4 sien1	#剛才
+正來	zang4 loi2	#一開始；才
 等哩	den3 li1
-僬仔	ziau2
-鳥仔	diau1
-蛙仔	gai3
+僬仔	ziau2 zai3
+鳥仔	diau1 zai3
+蛙仔	gai3 zai3
 揫嗨	ciu1 hoi1
 係講	he4 gong3
 來去	loi2 hi4
