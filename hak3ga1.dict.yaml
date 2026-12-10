@@ -10,6 +10,7 @@ import_tables:
   - hak3ga1.var
   - hak3ga1.words
   - hak3ga1.tts
+  - hak3ga1.tts.words
 ...
 
 # 《研究》同音字表
