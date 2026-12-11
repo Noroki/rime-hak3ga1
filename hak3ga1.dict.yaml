@@ -555,8 +555,8 @@ import_tables:
 黯	am4
 暗	am4
 犯	fam1
-凡	fan2	#有誤，待考
-帆	fan2	#有誤，待考
+#凡	fan2	#有誤，待考
+#帆	fan2	#有誤，待考
 氾	fam4
 泛	fam4
 犯	fam4
@@ -722,8 +722,8 @@ import_tables:
 翻	fan1
 番	fan1
 蕃	fan1
-# 凡	fan2	#有誤， 待考
-# 帆	fan2	#有誤， 待考
+凡	fan2	#有誤， 待考
+帆	fan2	#有誤， 待考
 還	fan2
 梵	fan2
 樊	fan2
@@ -1950,7 +1950,7 @@ import_tables:
 鉛	yen2
 沿	yen2
 丸	yen2
-# 元	yen2 #勘誤
+元	yen2 #美～
 援	yen2
 媛	yen2
 懸	yen2
@@ -4993,7 +4993,7 @@ import_tables:
 屬	zuk5
 束	cuk5
 刺	cuk5
-# 速	cuk5 #勘誤
+速	cuk5 #勘誤，待考
 矗	cuk5
 觸	cuk5
 促	cuk5
